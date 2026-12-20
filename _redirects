@@ -1,0 +1,4 @@
+https://redis-stack.io/*        https://redis.io/docs/    301!
+https://www.redis-stack.io/*    https://redis.io/docs/    301!
+http://redis-stack.io/*        https://redis.io/docs/    301!
+http://www.redis-stack.io/*    https://redis.io/docs/    301!
